@@ -9,7 +9,7 @@ const __dirname = path.dirname(__filename);
 
 export default defineConfig({
   plugins: [react(), tsconfigPaths()],
-  base: '/portfolio-v3/',
+  base: '/',
   resolve: {
     alias: {
       '~': path.resolve(__dirname, 'src'),

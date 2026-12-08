@@ -3,7 +3,7 @@
 픽셀 월드 콘셉트의 인터랙티브 프론트엔드 포트폴리오입니다.  
 캐릭터를 움직이며 About, Career, Contact 영역을 탐색하고, 숨은 상호작용과 업적을 발견할 수 있습니다.
 
-배포 URL: https://pmineq.github.io/portfolio-v3/
+배포 URL: https://minhye-portfolio-v3.pages.dev/
 
 ## 주요 기능
 
@@ -14,7 +14,7 @@
 - 업적 보상 스킨과 전체 달성 보상 왕관
 - Contact 편지 UI와 EmailJS 메일 전송
 - 모바일 방향키/Enter 조작 지원
-- GitHub Pages 자동 배포
+- Cloudflare Pages 무료 정적 호스팅
 
 ## 기술 스택
 
@@ -25,6 +25,24 @@
 - Framer Motion
 - Sass
 - EmailJS
+
+## 배포
+
+`v3`의 내용을 그대로 유지한 별도 개인 포트폴리오입니다. `v2` 주소는
+`https://minhye-portfolio.pages.dev/`로 유지합니다.
+
+```bash
+# 최초 1회: 이 프로젝트 전용 로그인 (Pages Write 권한 필요)
+npm run login:cloudflare
+
+# 빌드 후 무료 운영 주소에 배포
+npm run deploy
+```
+
+인증은 Git에서 제외한 `.cloudflare-auth/`에 저장하여 다른 프로젝트의 Wrangler 로그인과
+분리합니다. Direct Upload 방식이므로 GitHub 커밋만으로는 자동 배포되지 않습니다.
+이전 GitHub Pages 주소에는 앱 대신 포워딩 페이지를 배포하여, 새 주소로 자동 이동하도록
+유지합니다.
 
 ## 검증
 

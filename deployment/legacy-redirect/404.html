@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex,follow">
+    <meta name="referrer" content="no-referrer">
+    <link rel="canonical" href="https://minhye-portfolio-v3.pages.dev/">
+    <title>Portfolio</title>
+    <script>
+      (function () {
+        var prefix = '/portfolio-v3';
+        var path = window.location.pathname;
+        var search = window.location.search;
+        path = path.indexOf(prefix + '/') === 0 ? path.slice(prefix.length) : '/';
+        if (path === '/index.html' || path === '/404.html') path = '/';
+
+        // Keep links produced by the former GitHub Pages SPA fallback working.
+        if (path === '/') {
+          var params = {};
+          search.slice(1).split('&').forEach(function (part) {
+            var equals = part.indexOf('=');
+            if (equals !== -1) {
+              params[part.slice(0, equals)] = part.slice(equals + 1).replace(/~and~/g, '&');
+            }
+          });
+          if (Object.prototype.hasOwnProperty.call(params, 'p') && params.p.indexOf('/') === 0) {
+            path = params.p || '/';
+            search = params.q ? '?' + params.q : '';
+          }
+        }
+
+        var target = new URL('https://minhye-portfolio-v3.pages.dev/');
+        target.pathname = path;
+        target.search = search;
+        target.hash = window.location.hash;
+        window.location.replace(target.href);
+      }());
+    </script>
+    <noscript>
+      <meta http-equiv="refresh" content="0; url=https://minhye-portfolio-v3.pages.dev/">
+    </noscript>
+  </head>
+  <body>
+    <p>포트폴리오로 이동합니다. <a href="https://minhye-portfolio-v3.pages.dev/">바로가기</a></p>
+  </body>
+</html>
