@@ -34,3 +34,4 @@ dist-ssr
 /playwright-report/
 *.tsbuildinfo
 /.cloudflare-auth/
+/vite.config.js
